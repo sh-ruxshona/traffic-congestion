@@ -1,0 +1,25 @@
+InfrastructureID,RegionID,District,StreetName,Condition,ImprovementNeeded,LastInspected,EstimatedCost_USD
+INF001,REG001,Yunusobod,Amir Temur shoh kochasi,Fair,Sign replacement,2024-07-25,68229
+INF002,REG002,Yunusobod,Yunusobod kochasi,Poor,Road resurfacing,2025-02-25,329549
+INF003,REG003,Yunusobod,Navruz kochasi,Fair,Sign replacement,2026-03-17,365543
+INF004,REG004,Chilonzor,Bunyodkor shoh kochasi,Poor,Road resurfacing,2024-07-19,332595
+INF005,REG005,Chilonzor,Chilonzor kochasi,Poor,Road resurfacing,2026-04-28,250536
+INF006,REG006,Chilonzor,Qoratosh kochasi,Critical,Lane closure,2025-06-12,418227
+INF007,REG007,Shaykhontohur,Furkat kochasi,Fair,Sign replacement,2026-01-21,50451
+INF008,REG008,Shaykhontohur,Olmazar kochasi,Fair,Sign replacement,2025-06-06,131644
+INF009,REG009,Shaykhontohur,Shota Rustaveli kochasi,Good,No action needed,2024-09-27,0
+INF010,REG010,Mirzo Ulugbek,Mirzo Ulugbek kochasi,Good,No action needed,2025-04-11,0
+INF011,REG011,Mirzo Ulugbek,Ziyolilar kochasi,Poor,Road resurfacing,2024-08-09,396798
+INF012,REG012,Mirzo Ulugbek,Bogishamol kochasi,Poor,Road resurfacing,2024-11-21,398889
+INF013,REG013,Sergeli,Sergeli shoh kochasi,Good,No action needed,2025-05-23,0
+INF014,REG014,Sergeli,Yangi hayot kochasi,Fair,Sign replacement,2024-08-13,425402
+INF015,REG015,Sergeli,Ipak yoli kochasi,Critical,Lane closure,2024-11-04,388578
+INF016,REG016,Yakkasaray,Navoi kochasi,Good,No action needed,2025-04-16,0
+INF017,REG017,Yakkasaray,Yakkasaray kochasi,Fair,Sign replacement,2026-05-04,238765
+INF018,REG018,Yakkasaray,Mustakillik kochasi,Critical,Lane closure,2025-10-31,46080
+INF019,REG019,Uchtepa,Uchtepa kochasi,Poor,Road resurfacing,2024-07-17,62507
+INF020,REG020,Uchtepa,Sebzor kochasi,Critical,Lane closure,2026-06-15,5645
+INF021,REG021,Uchtepa,Hamza kochasi,Critical,Lane closure,2026-05-23,163149
+INF022,REG022,Bektemir,Bektemir kochasi,Poor,Road resurfacing,2024-08-27,477919
+INF023,REG023,Bektemir,Yangi bozor kochasi,Poor,Road resurfacing,2026-04-30,278582
+INF024,REG024,Bektemir,Sanoat kochasi,Good,No action needed,2025-08-25,0
